@@ -7,12 +7,9 @@ dist-ssr
 next-env.d.ts
 
 # Env
-.env
-.env.*
 !.env.example
 
 # Editor
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -36,3 +33,4 @@ pnpm-debug.log*
 scripts/.auth-test-creds.json
 
 .vercel
+config.bat
